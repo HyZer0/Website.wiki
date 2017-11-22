@@ -4,3 +4,6 @@ test
 @sudo yum install httpd@
 -sudo yum install httpd-
 #+sudo yum install httpd+
+
+p.1111
+bq.1111
