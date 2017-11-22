@@ -1,2 +1,2 @@
 test
-sudo yum install httpd
+@sudo yum install httpd@
