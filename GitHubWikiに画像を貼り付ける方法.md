@@ -11,3 +11,4 @@
 ![](https://user-images.githubusercontent.com/17429921/33179644-85aff324-d0ad-11e7-954b-71e6802a2ce1.png)
 
 5. コピーしたURLを張り付けて[Image URL]に張り付けて[OK]をクリック
+![](https://user-images.githubusercontent.com/17429921/33179261-21e0c0ae-d0ac-11e7-9a98-fa09c155de13.png)
