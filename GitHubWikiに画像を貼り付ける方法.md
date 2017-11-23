@@ -7,4 +7,7 @@
 3 画像をクリックし、URLをコピー
 ![](https://user-images.githubusercontent.com/17429921/33179260-21b04b2c-d0ac-11e7-9d46-faf86d0b4e2b.png)
 
-4.Wikiの画像を張りたいページに遷移し、
+4.Wikiの画像を張りたいページに遷移し、イメージマークをクリック
+![](https://user-images.githubusercontent.com/17429921/33179644-85aff324-d0ad-11e7-954b-71e6802a2ce1.png)
+
+5.コピーしたURLを張り付けて[Image URL]に張り付けて[OK]をクリック
