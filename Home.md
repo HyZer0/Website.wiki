@@ -12,6 +12,5 @@ WordPress.
 <br>
 [目的]
 Study.
-<br>
 </pre></body>
 </html>
