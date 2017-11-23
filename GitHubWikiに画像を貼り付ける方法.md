@@ -1,13 +1,13 @@
-1 issueタブから、[New　issue]をクリック
+1. issueタブから、[New　issue]をクリック
 ![](https://user-images.githubusercontent.com/17429921/33179257-2123dee4-d0ac-11e7-9c0b-ef848dfcff4c.png)
 
-2 貼り付けたい画像を赤い囲み内にドラッグ&ドロップし、[Submit New issue]をクリック
+2. 貼り付けたい画像を赤い囲み内にドラッグ&ドロップし、[Submit New issue]をクリック
 ![](https://user-images.githubusercontent.com/17429921/33179258-215280c8-d0ac-11e7-9825-9fdd865ebe83.png)
 
-3 画像をクリックし、URLをコピー
+3. 画像をクリックし、URLをコピー
 ![](https://user-images.githubusercontent.com/17429921/33179260-21b04b2c-d0ac-11e7-9d46-faf86d0b4e2b.png)
 
-4.Wikiの画像を張りたいページに遷移し、イメージマークをクリック
+4. Wikiの画像を張りたいページに遷移し、イメージマークをクリック
 ![](https://user-images.githubusercontent.com/17429921/33179644-85aff324-d0ad-11e7-954b-71e6802a2ce1.png)
 
-5.コピーしたURLを張り付けて[Image URL]に張り付けて[OK]をクリック
+5. コピーしたURLを張り付けて[Image URL]に張り付けて[OK]をクリック
