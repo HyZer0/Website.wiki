@@ -3,21 +3,25 @@
 <h1>Gitbub上でのコマンド・記述等のルールついて</h1>
 </head>
 <body>
-# コード
+# *コード*
 &#64;$ ls -la&#64;
-&nbsp; &nbsp; ↓
+&nbsp; ↓
 @$ ls -la@
 <br>
-# 太字
-<code></code>
-&nbsp; &nbsp; ↓
-<code>test_test_</code>
+# *太字*
+&lowast;Test&lowast;
+&nbsp; ↓
+*Test*
 <br>
-# 半角スペース
-
-<code>&nbsp; </code>
-
-&lt;code&gt;
-
+# *斜字*
+&#95;Test&#95;
+&nbsp; ↓
+_Test_
+<br>
+# *項目*
+&lowast;Test
+&nbsp; ↓
+●Test
+<br>
 <body>
 </html>
