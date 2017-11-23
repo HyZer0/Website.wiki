@@ -6,7 +6,7 @@
 # コマンド表記方法<br>
 "$"の後にコマンドを記載し、グレーアウト<br>
 <code>@$ sudo yum install httpd@</code><br>
-↓
+　↓
 @$ sudo yum install httpd@<br>
 <br>
 # 太字表記
