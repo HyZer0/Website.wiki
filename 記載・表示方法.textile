@@ -4,16 +4,20 @@
 </head>
 <body>
 # コード
-<code>@$ sudo yum install httpd@</code>
+&#64;$ ls -la&#64;
 &nbsp; &nbsp; ↓
-@$ sudo yum install httpd@
+@$ ls -la@
 <br>
 # 太字
-"*"で対象を囲う
+<code></code>
+&nbsp; &nbsp; ↓
 <code>test_test_</code>
 <br>
 # 半角スペース
 
 <code>&nbsp; </code>
+
+&lt;code&gt;
+
 <body>
 </html>
