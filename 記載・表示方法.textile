@@ -21,7 +21,12 @@ _Test_
 # *項目*
 &lowast;Test
 &nbsp; ↓
-●Test
+● Test
+<br>
+# *リスト*
+&#35; Test
+&nbsp; ↓
+ 1. Test
 <br>
 <body>
 </html>
