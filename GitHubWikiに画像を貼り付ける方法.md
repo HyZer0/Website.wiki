@@ -1,3 +1,6 @@
+GitHub Wikiでは、画像を指定するとき、URLでしか指定することができない。
+そこで、issueのページでは画像をドラッグ&ドロップで簡単に画像をアップロードできるため、issueページを活用した画像の貼り付け方法を記載する。
+
 1. issueタブから、[New　issue]をクリック
 ![](https://user-images.githubusercontent.com/17429921/33179257-2123dee4-d0ac-11e7-9c0b-ef848dfcff4c.png)
 
