@@ -1,0 +1,19 @@
+<html>
+<head>
+<h1>Gitbub上でのコマンド・記述等のルールついて</h1>
+</head>
+<body>
+# コード
+<code>@$ sudo yum install httpd@</code>
+&nbsp; &nbsp; ↓
+@$ sudo yum install httpd@
+<br>
+# 太字
+"*"で対象を囲う
+<code>test_test_</code>
+<br>
+# 半角スペース
+
+<code>&nbsp; </code>
+<body>
+</html>
