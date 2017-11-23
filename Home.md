@@ -1,12 +1,17 @@
-Welcome to the Website_construction wiki!
+<html>
+<head>
+<h3>Welcome to the Website_construction wiki!</h3>
 This Github is constructioned by HyZer0 and R.B
-
-[成果物]<br>
-
+</head>
+<body><pre>
+[成果物]
 Webサイト.
-
-[仕様]<br>
+<br>
+[仕様]
 WordPress.
-
-[目的]<br>
+<br>
+[目的]
 Study.
+<br>
+</pre></body>
+</html>
