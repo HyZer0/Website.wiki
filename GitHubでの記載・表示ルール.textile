@@ -1,0 +1,5 @@
+<h1>Gitbub上で記載するコマンド・画像等の表示ルール</h1>
+@$sudo yum install httpd@
+
+
+!https://user-images.githubusercontent.com/17429921/33176509-9b40d3f8-d0a2-11e7-9ffc-31acbf536662.png(aiueo)!
