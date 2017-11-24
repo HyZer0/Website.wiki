@@ -12,10 +12,10 @@
 <code>$ systemctl status firewalld</code><br>
 Runningと表示されていれば正常に起動している。<br><br>
 ・firewallの現状設定確認<br>
-<code>firewall-cmd --list-all</code><br><br>
+<code>$ firewall-cmd --list-all</code><br><br>
 
 ・httpサービスの追加<br>
-<code>firewall-cmd --permanent --add-service=http</code><br>
+<code>$ firewall-cmd --permanent --add-service=http</code><br>
 "--permanent"は常時サービス追加するためのoption<br>
 
 
