@@ -1,7 +1,7 @@
 <h2>1. AmazonEC2でRhel7.4の仮想サーバを構築</h2>
 <h3>1.</h3>
 <h2>2. Webサーバ構築</h2>
-<h3>2-1.パッケージのインストール（Apache/firewall/php)</h3>
+<h3>2-1.パッケージのインストール（Apache/FireWall/PHP)</h3>
 <code>$ yum install -y httpd firewalld php</code>
 <h3>2-2.firewallの設定</h3>
 ・firewalldのサービス起動<br>
