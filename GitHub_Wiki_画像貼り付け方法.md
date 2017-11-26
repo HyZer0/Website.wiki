@@ -15,7 +15,3 @@ GitHub Wikiでは、画像を指定するとき、URLでしか指定すること
 
 5. コピーしたURLを張り付けてImage URLに張り付けて「OK」をクリック
 ![](https://user-images.githubusercontent.com/29515716/33240611-0f758fd8-d2fc-11e7-8dd8-886f2ac8cb60.png)
-↑画像枠大きい
-
-* 2017/11/24 追記 [HyZer0]
-_画像の拡張子制限について記載._
