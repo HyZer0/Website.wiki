@@ -9,7 +9,7 @@ yumコマンド実行時、Another app is currently the yum lock;...<br>
 <code>$ ps aux | grep yum</code><br>
 <br>
 ```
-root     2905  0.0 10.6 532488 108272 pts/1   T    Nov20   0:20 /usr/bin/python /bin/yum -y update
+root     2905   0.0 10.6 532488 108272 pts/1   T    Nov20   0:20 /usr/bin/python /bin/yum -y update
 root     26934  0.0  2.5 363412 26256 pts/1   T    Nov20   0:00 /usr/bin/python /bin/yum install wget
 root     27232  0.0  2.5 363356 26232 pts/1   T    02:33   0:00 /usr/bin/python /bin/yum install -y php
 root     27239  0.0  0.2197608  2884 pts/1    T    02:34   0:00 sudo yum install -y php
