@@ -30,6 +30,5 @@ SELinuxの難解さと、余計な挙動が起きる可能性があるので、�
 <code>$ getenforce</code>
 
 <h2>3. ドメイン取得</h2><br>
-<h2>4. Amazonが提供するDNSサービス（Route64)を用いて名前解決</h2><br>
-
-sss
+<h2>4. Amazonが提供するDNSサービス（Route53)を用いて名前解決</h2><br>
+Route53はAmazonが提供するDNSサービス。
